@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizza Order Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🍕 Pizza Order Builder</h1>
+
+    <label>Size:</label>
+    <select id="pizza-size">
+      <option>Small</option>
+      <option selected>Medium</option>
+      <option>Large</option>
+    </select>
+
+    <label>Toppings:</label>
+    <div class="checkbox-group">
+      <label><input type="checkbox" value="Cheese"> Cheese</label>
+      <label><input type="checkbox" value="Onion"> Onion</label>
+      <label><input type="checkbox" value="Pepperoni"> Pepperoni</label>
+      <label><input type="checkbox" value="Mushrooms"> Mushrooms</label>
+    </div>
+
+    <label>Add-on:</label>
+    <select id="pizza-addon">
+      <option value="">None</option>
+      <option>Garlic Sauce</option>
+      <option>Side Salad</option>
+    </select>
+
+    <label>Delivery:</label>
+    <select id="pizza-delivery">
+      <option>Pickup</option>
+      <option selected>Standard</option>
+      <option>Contactless</option>
+    </select>
+
+    <button id="build-btn">Build Pizza</button>
+
+    <h2>Result:</h2>
+    <pre id="output">{ }</pre>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
